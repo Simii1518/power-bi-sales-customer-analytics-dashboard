@@ -36,7 +36,7 @@ An interactive Power BI dashboard developed to analyze sales performance, produc
 
 ## 📷 Dashboard Preview
 
-![Power BI Dashboard](Dashboard_Screenshot.png)
+![Power BI Dashboard](https://github.com/Simii1518/power-bi-sales-customer-analytics-dashboard/blob/main/Power%20BI%20dashboard%20screenshot.png)
 
 ## 📂 Project Files
 
